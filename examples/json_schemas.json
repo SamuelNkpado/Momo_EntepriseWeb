@@ -1,0 +1,44 @@
+{
+  "user_example": {
+    "user_id": 1,
+    "name": "Jane Smith",
+    "phone_number": "250791111111"
+  },
+
+  "transaction_category_example": {
+    "category_id": 1,
+    "category_name": "Deposit",
+    "description": "Money deposited into account"
+  },
+
+  "transaction_complete_example": {
+    "transaction_id": "76662021700",
+    "amount": 2000,
+    "transaction_date": "2024-05-10 16:30:51",
+    "balance_after": 2000,
+    "fee": 0,
+    "category": {
+      "category_id": 1,
+      "category_name": "Deposit",
+      "description": "Money deposited into account"
+    },
+    "participants": [
+      {
+        "role": "receiver",
+        "user": {
+          "user_id": 1,
+          "name": "Jane Smith",
+          "phone_number": "250791111111"
+        }
+      },
+      {
+        "role": "sender",
+        "user": {
+          "user_id": 2,
+          "name": "Samuel Carter",
+          "phone_number": "250792222222"
+        }
+      }
+    ]
+  }
+}
